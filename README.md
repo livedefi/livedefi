@@ -103,7 +103,7 @@ Send SOL to multiple addresses efficiently using **Address Lookup Tables (ALTs)*
 ## Other Projects
 Here are additional projects showcasing my breadth across Web3, security, AI tools, and DevOps.
 
- - [TEST-Token-Faucet] – ERC-20 token faucet on Sepolia with secure smart contracts and React frontend; includes limits, cooldown, blacklist, real-time metrics, and RainbowKit/Wagmi wallet connection.
+ - [TEST-Token-Faucet](https://github.com/livedefi/TEST-Token-Faucet) – ERC-20 token faucet on Sepolia with secure smart contracts and React frontend; includes limits, cooldown, blacklist, real-time metrics, and RainbowKit/Wagmi wallet connection.
 <a href="https://github.com/livedefi/TEST-Token-Faucet"><img src="https://img.shields.io/badge/GitHub-Repo-black?logo=github" alt="GitHub Repo" /></a>&nbsp;<a href="https://sepolia.etherscan.io/address/0xBCACFDD37b69eb826cF64E97bc4eDE7F33341B59"><img src="https://img.shields.io/badge/Contract%20(SimpleToken)-Online-brightgreen" alt="Contract (SimpleToken)" /></a>&nbsp;<a href="https://sepolia.etherscan.io/address/0x7B07473827BCc65714E2C28856231B3B66Cf2DdF"><img src="https://img.shields.io/badge/Contract%20(TokenFaucet)-Online-brightgreen" alt="Contract (TokenFaucet)" /></a>
  - [TimeShift-NFT (contract)](https://sepolia.etherscan.io/address/0xA7FF038011ab80e0837262c9BAe3814352317cF4) – Dynamic NFT updating its on-chain SVG color in real time, based on the current hour.
 <a href="https://github.com/livedefi/TimeShift-NFT"><img src="https://img.shields.io/badge/GitHub-Repo-black?logo=github" alt="GitHub Repo" /></a>&nbsp;<a href="https://sepolia.etherscan.io/address/0xA7FF038011ab80e0837262c9BAe3814352317cF4"><img src="https://img.shields.io/badge/Contract-Online-brightgreen" alt="Contract" /></a>
