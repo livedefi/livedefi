@@ -47,7 +47,7 @@ Smart Contract Engineer and DeFi Architect with 6+ years building production-gra
 
 
 <a id="stableguard"></a>
-### 1. [StableGuard]
+### 1. StableGuard
 
 **Modular, gas-optimized stablecoin protocol**  
 Secure, composable DeFi primitives, Dutch auctions, oracle safety, and repeg mechanisms.  
@@ -59,7 +59,7 @@ Comprehensive test suite using Foundry, with fuzzing and invariant checks.
 </p>
 
 <a id="stakeflow"></a>
-### 2. [StakeFlow]
+### 2. StakeFlow
 
 **High-performance Solana staking DApp built with Anchor and an on-chain Rust program**  
 Stake SPL tokens, earn rewards, and manage assets with a modern React frontend.  
@@ -72,7 +72,7 @@ Stake SPL tokens, earn rewards, and manage assets with a modern React frontend.
 </p>
 
 <a id="messagevault"></a>
-### 3. [MessageVault]
+### 3. MessageVault
 
 **Decentralized smart account DApp with Account Abstraction (EIP-4337)**  
 Store and emit on‑chain messages using **smart wallets** and integrate with The Graph for indexing.  
@@ -87,7 +87,7 @@ Store and emit on‑chain messages using **smart wallets** and integrate with Th
 
 
 <a id="solsplit"></a>
-### 4. [SolSplit]
+### 4. SolSplit
 
 **Solana multi‑send tool for efficient batch transactions**  
 Send SOL to multiple addresses efficiently using **Address Lookup Tables (ALTs)** and batched v0 transactions on Solana; supports large recipient lists.  
