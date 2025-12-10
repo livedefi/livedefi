@@ -13,7 +13,7 @@
 
 - [Areas of Expertise](#areas-of-expertise)
 - [Tech Stack](#tech-stack)
-- [Featured Projects](#featured-projects): [AutonomiX](#autonomix) | [StableGuard](#stableguard) | [StakeFlow](#stakeflow) | [MessageVault](#messagevault) | [HashNotes](#hashnotes) | [SolSplit](#solsplit) | [CryptoLens](#cryptolens)
+- [Featured Projects](#featured-projects): [StableGuard](#stableguard) | [StakeFlow](#stakeflow) | [MessageVault](#messagevault) | [SolSplit](#solsplit)
 - [Other Projects](#other-projects)
 ---
 
@@ -38,7 +38,7 @@ Smart Contract Engineer and DeFi Architect with 6+ years building production-gra
 `EVM Chains` • `Solana` • `Web3.js` • `Ethers.js` • `ERC-20/721/4337 (Account Abstraction)` • `ERC-8004 (agent NFTs)` • `x402 (micropayments)` • `DAOs` • `DeFi primitives` • `Staking` • `Smart Wallets` • `Subgraphs`  
 
 **Tools & DevOps:**  
-`CI/CD (GitHub Actions)` • `ESLint/Prettier` • `Vitest/Playwright` • `Vercel` • `Foundry` • `Hardhat` • `RainbowKit/Wagmi` • `The Graph` • `NVM`  
+`CI/CD (GitHub Actions)` • `ESLint/Prettier` • `Vitest/Playwright` • `Vercel` • `Foundry` • `Hardhat` • `The Graph` • `NVM`  
 
 
 ## Featured Projects
@@ -47,7 +47,7 @@ Smart Contract Engineer and DeFi Architect with 6+ years building production-gra
 
 
 <a id="stableguard"></a>
-### 2. [StableGuard]
+### 1. [StableGuard]
 
 **Modular, gas-optimized stablecoin protocol**  
 Secure, composable DeFi primitives, Dutch auctions, oracle safety, and repeg mechanisms.  
@@ -59,7 +59,7 @@ Comprehensive test suite using Foundry, with fuzzing and invariant checks.
 </p>
 
 <a id="stakeflow"></a>
-### 3. [StakeFlow]
+### 2. [StakeFlow]
 
 **High-performance Solana staking DApp built with Anchor and an on-chain Rust program**  
 Stake SPL tokens, earn rewards, and manage assets with a modern React frontend.  
@@ -72,7 +72,7 @@ Stake SPL tokens, earn rewards, and manage assets with a modern React frontend.
 </p>
 
 <a id="messagevault"></a>
-### 4. [MessageVault]
+### 3. [MessageVault]
 
 **Decentralized smart account DApp with Account Abstraction (EIP-4337)**  
 Store and emit on‑chain messages using **smart wallets** and integrate with The Graph for indexing.  
@@ -87,7 +87,7 @@ Store and emit on‑chain messages using **smart wallets** and integrate with Th
 
 
 <a id="solsplit"></a>
-### 6. [SolSplit]
+### 4. [SolSplit]
 
 **Solana multi‑send tool for efficient batch transactions**  
 Send SOL to multiple addresses efficiently using **Address Lookup Tables (ALTs)** and batched v0 transactions on Solana; supports large recipient lists.  
